@@ -43,10 +43,13 @@ Example:
 
 ## Authors and contributions
 - Nandhu Krishna Gopalakrishna Pillai (72614): backend, database, REST API, tests
-- Partner name (73352): frontend
+- Abhinav Vinod (73352): frontend (HTML, CSS, JavaScript UI, API integration, filtering, and screenshots)
+
 
 ## Screenshots
-To be added.
+![Task Manager UI](screenshots/pp.png)
+
 
 ## Demo link
-To be added.
+Local deployment: run `mvn spring-boot:run` and open `http://localhost:8080`.
+
