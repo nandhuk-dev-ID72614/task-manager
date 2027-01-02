@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Task Manager</h1>
+
+    <div id="errorBox" class="error hidden"></div>
+
+    <form id="taskForm" class="card">
+        <h2 id="formTitle">Add Task</h2>
+        <input type="hidden" id="taskId">
+
+        <label for="title">Title *</label>
+        <input type="text" id="title" maxlength="100" required placeholder="Enter task title">
+
+        <label for="description">Description</label>
+        <textarea id="description" maxlength="500" rows="3" placeholder="Optional details"></textarea>
+
+        <div class="row">
+            <div>
+                <label for="priority">Priority</label>
+                <select id="priority">
+                    <option value="LOW">LOW</option>
+                    <option value="MEDIUM" selected>MEDIUM</option>
+                    <option value="HIGH">HIGH</option>
+                </select>
+            </div>
+            <div>
+                <label for="dueDate">Due Date</label>
+                <input type="date" id="dueDate">
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" id="saveBtn">Add Task</button>
+            <button type="button" id="cancelBtn" class="secondary hidden">Cancel</button>
+        </div>
+    </form>
+
+    <div class="card filters">
+        <input type="text" id="searchInput" placeholder="Search by title...">
+        <select id="priorityFilter">
+            <option value="">All Priorities</option>
+            <option value="LOW">LOW</option>
+            <option value="MEDIUM">MEDIUM</option>
+            <option value="HIGH">HIGH</option>
+        </select>
+        <select id="completedFilter">
+            <option value="">All Statuses</option>
+            <option value="false">Pending</option>
+            <option value="true">Completed</option>
+        </select>
+    </div>
+
+    <ul id="taskList" class="task-list"></ul>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
